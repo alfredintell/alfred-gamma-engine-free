@@ -1,27 +1,27 @@
 ALFRED GAMMA LEVELS — NQ
-Generated: 2026-12-03 15:54:47 UTC
+Generated: 2026-12-03 17:19:15 UTC
 Source: FREE_PROXY_YAHOO_QQQ_OPTIONS_SCALED_TO_NQ
 
 Paste these into AlfredsEye Option Levels inputs:
 
-Call Resistance / Call Wall: 27551.0
-Put Support / Put Wall: 27345.5
-HVL / Gamma Flip: 27633.25
-0DTE Call Wall: 27551.0
-0DTE Put Wall: 27345.5
-0DTE Gamma Wall: 27551.0
-1D Max / Expected Move High: 27738.5
-1D Min / Expected Move Low: 27355.5
+Call Resistance / Call Wall: 27798.75
+Put Support / Put Wall: 27592.75
+HVL / Gamma Flip: 27634.0
+0DTE Call Wall: 27798.75
+0DTE Put Wall: 27592.75
+0DTE Gamma Wall: 27592.75
+1D Max / Expected Move High: 27896.5
+1D Min / Expected Move Low: 27563.5
 
-GEX 1: 27551.0
-GEX 2: 27592.25
-GEX 3: 27674.5
-GEX 4: 27633.25
-GEX 5: 27756.75
-GEX 6: 27510.0
-GEX 7: 27345.5
-GEX 8: 27468.75
-GEX 9: 27427.75
-GEX 10: 27386.75
+GEX 1: 27798.75
+GEX 2: 27592.75
+GEX 3: 27716.5
+GEX 4: 27675.25
+GEX 5: 28004.75
+GEX 6: 27757.5
+GEX 7: 27881.25
+GEX 8: 27634.0
+GEX 9: 27387.0
+GEX 10: 27469.25
 
 Free proxy level set. Uses ETF options and scales strikes to futures. Not MenthorQ, not exact CME futures options.
