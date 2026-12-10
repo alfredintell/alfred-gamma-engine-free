@@ -1,2 +1,2 @@
 symbol,generated_at_utc,futures_price,call_resistance,put_support,hvl_gamma_flip,zero_dte_call_wall,zero_dte_put_wall,zero_dte_gamma_wall,expected_move_high,expected_move_low,gex_1,gex_2,gex_3,gex_4,gex_5,gex_6,gex_7,gex_8,gex_9,gex_10
-ES,2026-12-10 05:44:02 UTC,7209.5,7212.0,7202.0,5471.25,7212.0,7202.0,7212.0,7286.75,7132.25,7212.0,7202.0,7222.0,7192.0,7232.0,7182.25,7241.75,7172.25,7281.5,7361.25
+ES,2026-12-10 07:38:06 UTC,7226.0,7228.5,7218.5,5483.75,7228.5,7218.5,7228.5,7303.5,7148.5,7228.5,7218.5,7238.5,7208.5,7248.5,7198.5,7258.5,7188.5,7298.25,7378.0
