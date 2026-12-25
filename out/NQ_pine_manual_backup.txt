@@ -1,5 +1,5 @@
 ALFRED GAMMA LEVELS — NQ
-Generated: 2026-12-25 20:35:14 UTC
+Generated: 2026-12-25 22:58:05 UTC
 Source: FREE_PROXY_YAHOO_QQQ_OPTIONS_SCALED_TO_NQ
 
 Paste these into AlfredsEye Option Levels inputs:
