@@ -3,7 +3,7 @@
   "futures_symbol": "NQ=F",
   "proxy_symbol": "QQQ",
   "source": "FREE_PROXY_YAHOO_QQQ_OPTIONS_SCALED_TO_NQ",
-  "generated_at_utc": "2026-12-30 21:26:19 UTC",
+  "generated_at_utc": "2026-12-30 23:39:21 UTC",
   "futures_price": 669.75,
   "proxy_price": 669.63,
   "scale_ratio": 1.0,
@@ -25,7 +25,7 @@
     668.0,
     672.0,
     676.0,
-    667.0
+    677.0
   ],
   "note": "Free proxy level set. Uses ETF options and scales strikes to futures. Not MenthorQ, not exact CME futures options."
 }

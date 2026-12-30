@@ -1,5 +1,5 @@
 ALFRED GAMMA LEVELS — NQ
-Generated: 2026-12-30 21:26:19 UTC
+Generated: 2026-12-30 23:39:21 UTC
 Source: FREE_PROXY_YAHOO_QQQ_OPTIONS_SCALED_TO_NQ
 
 Paste these into AlfredsEye Option Levels inputs:
@@ -22,6 +22,6 @@ GEX 6: 674.0
 GEX 7: 668.0
 GEX 8: 672.0
 GEX 9: 676.0
-GEX 10: 667.0
+GEX 10: 677.0
 
 Free proxy level set. Uses ETF options and scales strikes to futures. Not MenthorQ, not exact CME futures options.
