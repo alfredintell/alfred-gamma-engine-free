@@ -1,5 +1,5 @@
 ALFRED GAMMA LEVELS — ES
-Generated: 2026-12-31 21:25:35 UTC
+Generated: 2026-12-31 23:38:04 UTC
 Source: FREE_PROXY_YAHOO_SPY_OPTIONS_SCALED_TO_ES
 
 Paste these into AlfredsEye Option Levels inputs:
@@ -15,8 +15,8 @@ HVL / Gamma Flip: 460.0
 
 GEX 1: 723.0
 GEX 2: 725.0
-GEX 3: 724.0
-GEX 4: 722.0
+GEX 3: 722.0
+GEX 4: 724.0
 GEX 5: 730.0
 GEX 6: 720.0
 GEX 7: 728.0

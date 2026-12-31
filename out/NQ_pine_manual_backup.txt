@@ -1,26 +1,26 @@
 ALFRED GAMMA LEVELS — NQ
-Generated: 2026-12-31 21:25:35 UTC
+Generated: 2026-12-31 23:38:03 UTC
 Source: FREE_PROXY_YAHOO_QQQ_OPTIONS_SCALED_TO_NQ
 
 Paste these into AlfredsEye Option Levels inputs:
 
 Call Resistance / Call Wall: 665.0
-Put Support / Put Wall: 662.0
-HVL / Gamma Flip: 405.0
+Put Support / Put Wall: 661.0
+HVL / Gamma Flip: 650.0
 0DTE Call Wall: 665.0
-0DTE Put Wall: 662.0
+0DTE Put Wall: 661.0
 0DTE Gamma Wall: 665.0
 1D Max / Expected Move High: 666.5
 1D Min / Expected Move Low: 658.5
 
 GEX 1: 665.0
-GEX 2: 662.0
-GEX 3: 661.0
+GEX 2: 661.0
+GEX 3: 662.0
 GEX 4: 663.0
 GEX 5: 660.0
-GEX 6: 664.0
-GEX 7: 666.0
-GEX 8: 670.0
+GEX 6: 670.0
+GEX 7: 664.0
+GEX 8: 666.0
 GEX 9: 667.0
 GEX 10: 669.0
 
